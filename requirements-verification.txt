@@ -1,0 +1,6 @@
+# Versions used for local source-versus-English execution verification.
+# This is not the historical Google Colab environment.
+numpy==1.26.4
+pandas==2.2.2
+scikit-learn==1.4.2
+matplotlib==3.8.4

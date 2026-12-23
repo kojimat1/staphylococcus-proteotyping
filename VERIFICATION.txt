@@ -1,0 +1,29 @@
+VERIFICATION SUMMARY
+
+English translation and publication preparation completed.
+
+- Six input CSV files are byte-identical to the supplied originals.
+- Japanese text is absent from the public notebook and public text files.
+- All notebook code cells compile.
+- Executable ASTs match the source after excluding translated docstrings and documented I/O substitutions.
+- Original and English classification/candidate-selection cells were executed separately on the complete supplied dataset.
+- Their three output CSV files contain identical values.
+- Their ROC images are pixel-identical.
+- Historical AUC: 0.9781165296468715; SD: 0.004097228515287254; both reproduced exactly.
+- Historical 25 selected candidates, ranks and presence statistics reproduced unchanged.
+- Ten historical candidate scores differ only in final digits; maximum absolute difference: 1.3e-16.
+
+Verification environment:
+python: 3.10.14
+numpy: 1.26.4
+pandas: 2.2.2
+scikit-learn: 1.4.2
+matplotlib: 3.8.4
+
+Execution scope:
+The Colab Drive mount was bypassed and directory paths were redirected to isolated local directories. No numerical settings or computational steps were changed. The original TXT conversion cell was checked structurally but not executed against original TXT data, because those files were not supplied.
+
+Publication changes:
+English Markdown/comments/docstring; English example Drive path; classifier CSV prefix 260116_ -> 261110_ to match the supplied equivalent input files; cleared saved outputs and environment-specific UI metadata. No strain/sample identifiers were changed.
+
+Original files were not modified. No GitHub upload was performed.

@@ -1,0 +1,6 @@
+{
+  "source": "Version-reporting cell saved in the original 261110 notebook",
+  "recorded_output": [
+    "Python: 3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]\nNumPy: 2.4.6\npandas: 2.2.3\nscikit-learn: 1.6.1\nMatplotlib: 3.10.0\n"
+  ]
+}

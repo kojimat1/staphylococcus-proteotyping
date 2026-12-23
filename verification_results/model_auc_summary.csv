@@ -1,0 +1,2 @@
+model,mean_auc,std_auc,n_splits
+RandomForest,0.9781165296468715,0.004097228515287254,5
